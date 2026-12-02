@@ -39,6 +39,42 @@
   "coverPos": "50% 40%"
  },
  {
+  "id": "prix-pain-2026",
+  "title": "Pain : le ministère refuse la hausse à 210 francs CFA",
+  "date": "2026-11-23",
+  "place": "Dakar",
+  "summary": "Le ministère de l'Industrie et du Commerce rejette le prix proposé par certains boulangers et annonce des Assises nationales de la boulangerie.",
+  "body": "Le ministère de l'Industrie et du Commerce juge « inacceptable » le prix de vente de 210 francs CFA proposé par certains boulangers pour le pain. Dans un communiqué du 23 novembre 2026, il rappelle que le pain est un produit de grande consommation et qu'une hausse décidée seul, sans concertation, menace le pouvoir d'achat des ménages.\n\nLe communiqué fait suite à l'annonce d'un arrêt de travail dans certaines boulangeries. Le ministère assure que l'approvisionnement en pain continuera partout dans le pays.\n\nPlutôt qu'une révision immédiate du prix, l'État dit privilégier des réformes de fond pour rendre la filière plus rentable. Trois pistes sont annoncées :\n\nRéduire les charges des boulangeries. Le ministère étudie des allègements sur le plan fiscal, douanier et énergétique, notamment grâce à l'énergie solaire.\n\nModerniser et assainir. Il prévoit un appui technique pour renouveler les outils de production et renforcer les normes d'hygiène.\n\nMieux organiser la filière. Il veut améliorer les circuits de distribution et développer des points de vente réglementés, avec les collectivités territoriales.\n\nCes pistes seront arrêtées lors des Assises nationales de la boulangerie, prévues prochainement avec tous les acteurs du secteur. Leur but : un diagnostic partagé et une feuille de route qui garantisse la viabilité des boulangeries tout en protégeant les consommateurs. Les discussions se poursuivent avec les organisations professionnelles pour fixer la date et le programme. Le ministère appelle les boulangers à privilégier la concertation.",
+  "cover": "img/actu/prix-pain-2026.jpg",
+  "coverPos": "50% 0%",
+  "photos": [
+   "img/actu/prix-pain-2026-communique.jpg"
+  ],
+  "captions": [
+   "Communiqué de presse n°003911 MINCOM/SG/SP du 23 novembre 2026"
+  ],
+  "docUrl": "docs/communique-prix-pain-2026.pdf",
+  "docTitle": "Lire le communiqué du ministère (PDF)"
+ },
+ {
+  "id": "suspension-importations-sucre-2026",
+  "title": "Sucre : les importations suspendues depuis le 20 novembre",
+  "date": "2026-11-20",
+  "place": "Dakar",
+  "summary": "Le ministère de l'Industrie et du Commerce ne délivre plus d'autorisations d'importation de sucre et assure que l'approvisionnement reste garanti.",
+  "body": "Le ministère de l'Industrie et du Commerce suspend les autorisations d'importation de sucre à partir du 20 novembre 2026. Concrètement, les Déclarations d'importation de produits alimentaires (DIPA) ne sont plus délivrées pour le sucre.\n\nLa mesure suit le démarrage de la production de la Compagnie sucrière sénégalaise (CSS) et la mise en vente de son sucre. Elle s'inscrit dans la politique d'import-substitution, comme les mesures déjà prises pour la banane, la pomme de terre et l'oignon. Objectif affiché : protéger l'industrie locale et pousser la production nationale.\n\nLe ministère dit vouloir accompagner la CSS pour qu'elle augmente ses capacités, avec à terme l'autosuffisance en sucre.\n\nEt pour les consommateurs ? Le ministère assure qu'il n'y aura pas de pénurie. Selon lui, la production des usines de Richard-Toll et les stocks disponibles couvrent toute la demande nationale. Il précise aussi que le sucre mis sur le marché respecte les normes de qualité en vigueur, et que l'approvisionnement sera régulier sur tout le territoire.",
+  "cover": "img/actu/suspension-importations-sucre-2026.jpg",
+  "coverPos": "50% 0%",
+  "photos": [
+   "img/actu/suspension-importations-sucre-2026-communique.jpg"
+  ],
+  "captions": [
+   "Communiqué de presse n°003910 MINCOM/SG/SP du 20 novembre 2026"
+  ],
+  "docUrl": "docs/communique-suspension-importations-sucre-2026.pdf",
+  "docTitle": "Lire le communiqué du ministère (PDF)"
+ },
+ {
   "id": "fb-sobriete-energetique-2026",
   "title": "Chaleur et énergie : l'ADEC au lancement de la campagne de sobriété énergétique",
   "date": "2026-07-31",
