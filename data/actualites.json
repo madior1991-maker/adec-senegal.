@@ -1,5 +1,23 @@
 [
  {
+  "id": "levee-gel-bananes-2026",
+  "title": "Bananes : le gel des importations levé à partir du 30 novembre",
+  "date": "2026-11-30",
+  "place": "Dakar",
+  "summary": "Le ministère de l'Industrie et du Commerce lève le gel instauré en juin, face à la baisse attendue de la production locale en fin d'année.",
+  "body": "Le ministère de l'Industrie et du Commerce lève le gel des importations de bananes à compter du 30 novembre 2026. La décision figure dans une lettre circulaire datée du même jour, adressée à la Direction générale des Douanes, à la Direction du Commerce intérieur et à la Direction de la Protection des Végétaux.\n\nLe gel était en place depuis le 29 juin 2026. Il visait à écouler la production nationale et à soutenir les revenus des producteurs, dans le cadre de la politique d'import-substitution.\n\nSelon l'évaluation de l'Agence de Régulation des Marchés (ARM), 50 000 tonnes de bananes produites au Sénégal ont été commercialisées entre juillet et novembre 2026. Le marché a été approvisionné de façon régulière. Mais la production locale doit baisser en novembre et décembre. Le ministère lève donc le gel pour garantir un approvisionnement correct du marché.\n\nUn comité de suivi, présidé par l'ARM, mettra en place un mécanisme de régulation du marché qui tiendra compte de la production locale disponible.\n\nPour les consommateurs, l'enjeu est simple : des bananes disponibles toute l'année, à un prix raisonnable.",
+  "cover": "img/actu/levee-gel-bananes-2026.jpg",
+  "coverPos": "50% 0%",
+  "photos": [
+   "img/actu/levee-gel-bananes-2026-lettre.jpg"
+  ],
+  "captions": [
+   "Lettre circulaire n°003987 MINCOM/ARM/SP du 30 novembre 2026"
+  ],
+  "docUrl": "docs/lettre-circulaire-levee-gel-importations-bananes-2026.pdf",
+  "docTitle": "Lire la lettre circulaire du ministère (PDF)"
+ },
+ {
   "id": "rencontre-plomb-peintures-2026",
   "title": "Plomb dans les peintures : une rencontre nationale pour faire appliquer la norme",
   "date": "2026-11-26",
